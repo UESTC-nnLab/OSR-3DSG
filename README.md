@@ -1,4 +1,4 @@
-# OSR-3DSG: Scene-Level Orthogonal Spectral Anchoring (SOSA) for 3D Scene Graph Pretraining
+# Over-Smoothing-Resistant 3D Scene Graph Pretraining via Schur-Complement Canonical Wiener Target Regularization
 
 本仓库包含当前最佳完整版本 **SOSA V5b**（**有界黄金区正交谱锚定 + Ep-1 Sinkhorn-Knopp 最优传输 DINO + Point-MAE 在线局部 PCA 法向量 + 单位球面锥漂移锚定**）自监督 3D 场景图预训练方案的完整可运行代码、配置、方法理论文档、V1–V4 复盘报告及训练日志（不含模型权重 `.pt` 文件）。
 
